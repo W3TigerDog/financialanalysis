@@ -77,6 +77,8 @@ HTTP = requests.Session()
 
 
 def get_stock_price(symbol):
+    symbol = symbol.upper()
+
     try:
         url = f"https://api.massive.com/v2/snapshot/locale/us/markets/stocks/tickers/{symbol}"
 
